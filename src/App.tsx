@@ -79,7 +79,7 @@ function App() {
               Sometimes I stare at these photos and wonder how I got lucky enough to meet you. You have been my peace on loud days, and the reason I smile when a day feels heavy. You did not just walk into my life. You stayed, softly, and made a home there.
             </p>
             <p>
-              There are nights I lie awake thinking about you. A lot, ufunge. The park. The bench. The 3am calls. The way you laugh when I cover your eyes. I do not want a single Christmas after this without you in it.
+              There are nights I lie awake thinking about you. A lot, ufunge. The park. The bench. The way you laugh when I cover your eyes. I do not want a single Christmas after this without you in it.
             </p>
             <p>
               If you ever doubt it, even for a second, know this. I choose you. Quiet days. Loud days. Every day.
