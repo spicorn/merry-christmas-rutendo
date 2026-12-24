@@ -1,0 +1,125 @@
+@import '@fontsource/libre-baskerville/400.css';
+@import '@fontsource/libre-baskerville/400-italic.css';
+@import '@fontsource/libre-baskerville/700.css';
+@import '@fontsource/nunito-sans/400.css';
+@import '@fontsource/nunito-sans/600.css';
+@import '@fontsource/nunito-sans/700.css';
+@import '@fontsource/great-vibes/400.css';
+
+:root {
+  --snow: #f4eef8;
+  --surface: #fff9fd;
+  --ink: #2c2036;
+  --muted: #6b5a78;
+  --lilac: #7d5a9e;
+  --lilac-deep: #5c3d7a;
+  --btn: #5c3d7a;
+  --btn-hover: #6d4a90;
+  --btn-text: #fff9fd;
+  --pine: #1f5a42;
+  --berry: #a33b4c;
+  --gold: #b8923e;
+  --line: #e4d6ee;
+  --shadow: 0 18px 50px rgba(92, 61, 122, 0.12);
+  --radius: 22px;
+  --radius-sm: 14px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --font-display: 'Libre Baskerville', Georgia, serif;
+  --font-body: 'Nunito Sans', 'Segoe UI', sans-serif;
+  --font-script: 'Great Vibes', cursive;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --snow: #1a1420;
+    --surface: #241c2c;
+    --ink: #f6effa;
+    --muted: #c9b8d4;
+    --lilac: #c4a4dc;
+    --lilac-deep: #e4d0f2;
+    --btn: #7a549c;
+    --btn-hover: #8d68b0;
+    --btn-text: #fff9fd;
+    --pine: #7dcaa8;
+    --berry: #e07a88;
+    --gold: #e0c27a;
+    --line: #3a2d46;
+    --shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100dvh;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(125, 90, 158, 0.16), transparent 46%),
+    radial-gradient(ellipse at 90% 100%, rgba(31, 90, 66, 0.1), transparent 42%),
+    var(--snow);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  display: block;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--lilac);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -40px;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 8px 12px;
+  border-radius: 999px;
+  z-index: 20;
+}
+
+.skip:focus {
+  top: 12px;
+}
+
+.script {
+  font-family: var(--font-script);
+  font-weight: 400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
